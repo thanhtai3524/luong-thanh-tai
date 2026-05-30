@@ -1,0 +1,397 @@
+/* reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    color:#222;
+    background:#fff;
+    overflow-x:hidden;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+    padding-left:0;
+    margin-bottom:0;
+}
+
+img{
+    width:100%;
+    display:block;
+}
+
+/* header */
+
+.topbar{
+    padding:15px 0;
+    border-bottom:1px solid #eee;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.social i,
+.icons i{
+    margin:0 8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social i:hover,
+.icons i:hover{
+    color:#888;
+}
+
+.navbar{
+    background:#fff;
+    border-bottom:1px solid #f2f2f2;
+}
+
+.navbar-nav .nav-link{
+    color:#000 !important;
+    font-size:14px;
+    font-weight:600;
+    margin:0 12px;
+    position:relative;
+    transition:.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#666 !important;
+}
+
+.navbar-nav .nav-link::after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#000;
+    transition:.3s;
+}
+
+.navbar-nav .nav-link:hover::after{
+    width:100%;
+}
+
+/* banner */
+
+.hero-item{
+    position:relative;
+    overflow:hidden;
+}
+
+.hero-item img{
+    transition:0.5s;
+}
+
+.hero-item:hover img{
+    transform:scale(1.05);
+}
+
+.overlay{
+    position:absolute;
+    bottom:35px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+    width:100%;
+}
+
+.overlay h5{
+    color:#fff;
+    font-size:18px;
+    margin-bottom:15px;
+    font-weight:700;
+}
+
+.btn-shop{
+    background:#fff;
+    color:#000;
+    padding:12px 30px;
+    font-size:13px;
+    font-weight:bold;
+    transition:.3s;
+    display:inline-block;
+}
+
+.btn-shop:hover{
+    background:#000;
+    color:#fff;
+}
+
+/* service */
+
+.features{
+    padding:30px 0;
+    background:#fafafa;
+}
+
+.features h6{
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.features p{
+    color:#777;
+    font-size:14px;
+}
+
+/* backpack section */
+
+.banner{
+    margin-top:30px;
+}
+
+.banner-content{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:#f8f8f8;
+}
+
+.banner-content h2{
+    font-size:36px;
+    font-weight:700;
+}
+
+.banner-content p{
+    color:#666;
+    margin:15px 0;
+}
+
+.buttons a{
+    display:inline-block;
+    margin:5px;
+    padding:12px 25px;
+    background:#000;
+    color:#fff;
+    transition:.3s;
+}
+
+.buttons a:hover{
+    background:#444;
+}
+
+/* title */
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* product */
+
+.product-card{
+    text-align:center;
+    margin-bottom:30px;
+    overflow:hidden;
+    cursor:pointer;
+}
+
+.product-card img{
+    transition:0.4s;
+}
+
+.product-card:hover img{
+    transform:scale(1.04);
+}
+
+.product-card h5,
+.product-card h6{
+    margin-top:15px;
+    font-weight:600;
+}
+
+.product-card p{
+    color:#666;
+    margin-top:8px;
+}
+
+/* denim */
+
+.denim{
+    background:#f5f5f5;
+    padding:100px 0;
+    text-align:center;
+}
+
+.denim h2{
+    font-size:38px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.denim p{
+    max-width:700px;
+    margin:auto;
+    margin-bottom:25px;
+    color:#666;
+}
+
+.btn-white{
+    display:inline-block;
+    padding:12px 25px;
+    background:#fff;
+    color:#000;
+    border:1px solid #ddd;
+    margin:5px;
+    transition:.3s;
+}
+
+.btn-white:hover{
+    background:#000;
+    color:#fff;
+}
+
+/* trending */
+
+.trending{
+    padding:80px 0;
+}
+
+.trending img{
+    transition:.4s;
+}
+
+.trending img:hover{
+    transform:scale(1.02);
+}
+
+/* instagram */
+
+.friends{
+    padding:80px 0;
+}
+
+.friends h2{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+.friends p{
+    color:#777;
+    margin-bottom:40px;
+}
+
+/* newsletter */
+
+.input-group .form-control{
+    border-radius:0;
+    box-shadow:none !important;
+}
+
+.input-group .btn{
+    border-radius:0;
+}
+
+/* footer */
+
+footer{
+    background:#f8f8f8;
+    padding-top:60px;
+    margin-top:50px;
+}
+
+footer h5{
+    font-size:16px;
+    margin-bottom:20px;
+    font-weight:700;
+}
+
+footer ul li{
+    margin-bottom:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+footer ul li:hover{
+    padding-left:6px;
+    color:#888;
+}
+
+footer p{
+    color:#666;
+}
+
+.copyright{
+    margin-top:40px;
+    border-top:1px solid #ddd;
+    padding:20px 0;
+    color:#777;
+}
+
+/* mobile */
+
+@media(max-width:992px){
+
+    .logo{
+        font-size:24px;
+    }
+
+    .banner-content{
+        padding:50px 20px;
+    }
+
+    .banner-content h2{
+        font-size:28px;
+    }
+
+    .section-title{
+        font-size:26px;
+    }
+
+    .denim h2{
+        font-size:30px;
+    }
+}
+
+@media(max-width:768px){
+
+    .topbar{
+        text-align:center;
+    }
+
+    .social,
+    .icons{
+        margin:10px 0;
+    }
+
+    .overlay h5{
+        font-size:15px;
+    }
+
+    .btn-shop{
+        padding:10px 20px;
+    }
+
+    .banner-content h2{
+        font-size:24px;
+    }
+
+    .section-title{
+        font-size:22px;
+    }
+
+    footer{
+        text-align:center;
+    }
+}
